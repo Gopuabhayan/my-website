@@ -1,122 +1,97 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gopu's personal website</title>
-
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
-
-
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-
+    <title>Gopu's Personal Site</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <div class="container">
-        <header>
-            <a href="#" class="logo">Gopu Abhayan</a>
-            <nav class="navbar">
-                <a href="#home" class="active">Home</a>
-                <a href="#projects">Projects</a>
-                <a href="#contact">Contact</a>
+   <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Gopu Abhayan</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
             </nav>
-        </header>
+        </div>
+    </header>
 
-        <section class="home" id="home">
+    <section class="hero" id="Home">
+        <div class="container">
+            <h1>Welcome to Gopu's Personal Site</h1>
+            <p>Explore my projects and learn more about me.</p>
+            <a href="#contact" class="btn">Get in Touch</a>
+        </div>
+    </section>
 
-            <div class="home-content">
-                <h1>Gopu Abhayan</h1>
-                <h2>Frontend Developer</h2>
-                <p>Hello! I'm GOPU Abhayan, a 8th-standard student with a passion for science and discovery. I aspire to
-                    become a scientist specializing in chemistry.
-                    Alongside my studies, I love exploring coding and web development, which allow me to bring my ideas
-                    to life. Join me on my journey as I explore the wonders of science and technology</p>
-                <div class="social">
-                    <a href="#" class="btn">Contact me</a>
-                    <div class="social-icons">
-                        <a href="#"><i class="fab fa-github"></i></a>
-                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
-                    </div>
+    <section class="content" id="about">
+        <div class="container">
+            <h2>About Me</h2>
+            <p>Hello! I'm GOPU Abhayan, a 6th-standard student with a passion for science and discovery. I aspire to become a scientist specializing in chemistry.
+               Alongside my studies, I love exploring coding and web development, which allow me to bring my ideas to life. Join me on my journey as I explore the wonders of science and technology!</p>
+        </div>
+    </section>
+
+
+    <section id="projects">
+        <div class="container">
+            <h2>Projects</h2>
+            <p>Here are some of my recent projects:</p>
+           <div class="projects">
+                <div class="projects-card">
+                    <h3>Measurement guru</h3>
+                    <p>Measurements guru is a simple project to help with understanding different units of measurement.</p>
+                </div>
+                <div class="projects-card">
+                    <h3>yondu</h3>
+                    <p>Yondu is a Personal journaling app.</p>
+                </div>
+                <div class="projects-card">
+                    <h3>slacky</h3>
+                    <p>Slacky is a slack bot for communications.</p>
+                </div>
+                <div class="projects-card">
+                    <h3>Money plant</h3>
+                    <p>Money plant is a money management app.</p>
                 </div>
             </div>
+        </div>
+        </div>
+    </section>
 
-            <div class="home-img">
-                <div class="glowing-border">
-                    <img src="image/profile.png" alt="Gopu Abhayan - Frontend Developer & Chemist">
-                </div>
+      <section id="contact">
+        <div class="container">
+            <h2>Fill the Form</h2>
+            <div class="contact-form">
+                <form id="googleSheetForm">
+                    <div class="form-group">
+                        <label for="name">Your Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Your Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Your Phone</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message" rows="4"></textarea>
+                    </div>
+                    <button type="submit" class="btn">Send Message</button>
+                </form>
+                <div id="formMessage" class="form-message"></div>
             </div>
+        </div>
+    </section>
 
-        </section>
-
-        <section class="projects" id="projects">
-            <h2 class="heading">My <span>Projects</span></h2>
-            <div class="projects-container">
-                <div class="project-box">
-                    <img src="image/background.jpg" alt="Project 1">
-                    <div class="project-layer">
-                        <h4>Chemistry Lab Sim</h4>
-                        <p>Interactive chemistry experiment simulator built with web technologies.</p>
-                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-                <div class="project-box">
-                    <img src="image/background.jpg" alt="Project 2">
-                    <div class="project-layer">
-                        <h4>AI Assistant UI</h4>
-                        <p>A beautiful responsive UI for an AI pair programming agent.</p>
-                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="projects-container">
-                <div class="project-box">
-                    <img src="image/background.jpg" alt="Project 1">
-                    <div class="project-layer">
-                        <h4>Chemistry Lab Sim</h4>
-                        <p>Interactive chemistry experiment simulator built with web technologies.</p>
-                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-                <div class="project-box">
-                    <img src="image/background.jpg" alt="Project 2">
-                    <div class="project-layer">
-                        <h4>AI Assistant UI</h4>
-                        <p>A beautiful responsive UI for an AI pair programming agent.</p>
-                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
-                    </div>
-                </div>
-            </div>
-
-
-        </section>
-
-        <section class="contact" id="contact">
-            <h2 class="heading">Contact <span>Me</span></h2>
-            <form action="#">
-                <div class="input-box">
-                    <input type="text" placeholder="Full Name">
-                    <input type="email" placeholder="Email Address">
-                </div>
-                <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
-                <input type="submit" value="Send Message" class="btn">
-            </form>
-        </section>
-
-        <!-- Toast Notifications -->
-        <div id="toastBox"></div>
-    </div>
-
-    <script src="script.js"></script>
 </body>
-
 </html>
