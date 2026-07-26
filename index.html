@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gopu's personal website</title>
+
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <a href="#" class="logo">Gopu Abhayan</a>
+            <nav class="navbar">
+                <a href="#home" class="active">Home</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <section class="home" id="home">
+
+            <div class="home-content">
+                <h1>Gopu Abhayan</h1>
+                <h2>Frontend Developer</h2>
+                <p>Hello! I'm GOPU Abhayan, a 8th-standard student with a passion for science and discovery. I aspire to
+                    become a scientist specializing in chemistry.
+                    Alongside my studies, I love exploring coding and web development, which allow me to bring my ideas
+                    to life. Join me on my journey as I explore the wonders of science and technology</p>
+                <div class="social">
+                    <a href="#" class="btn">Contact me</a>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="home-img">
+                <div class="glowing-border">
+                    <img src="image/profile.png" alt="Gopu Abhayan - Frontend Developer & Chemist">
+                </div>
+            </div>
+
+        </section>
+
+        <section class="projects" id="projects">
+            <h2 class="heading">My <span>Projects</span></h2>
+            <div class="projects-container">
+                <div class="project-box">
+                    <img src="image/background.jpg" alt="Project 1">
+                    <div class="project-layer">
+                        <h4>Chemistry Lab Sim</h4>
+                        <p>Interactive chemistry experiment simulator built with web technologies.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <img src="image/background.jpg" alt="Project 2">
+                    <div class="project-layer">
+                        <h4>AI Assistant UI</h4>
+                        <p>A beautiful responsive UI for an AI pair programming agent.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="projects-container">
+                <div class="project-box">
+                    <img src="image/background.jpg" alt="Project 1">
+                    <div class="project-layer">
+                        <h4>Chemistry Lab Sim</h4>
+                        <p>Interactive chemistry experiment simulator built with web technologies.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+                <div class="project-box">
+                    <img src="image/background.jpg" alt="Project 2">
+                    <div class="project-layer">
+                        <h4>AI Assistant UI</h4>
+                        <p>A beautiful responsive UI for an AI pair programming agent.</p>
+                        <a href="#"><i class="fas fa-external-link-alt"></i></a>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+        <section class="contact" id="contact">
+            <h2 class="heading">Contact <span>Me</span></h2>
+            <form action="#">
+                <div class="input-box">
+                    <input type="text" placeholder="Full Name">
+                    <input type="email" placeholder="Email Address">
+                </div>
+                <textarea name="" id="" cols="30" rows="10" placeholder="Your Message"></textarea>
+                <input type="submit" value="Send Message" class="btn">
+            </form>
+        </section>
+
+        <!-- Toast Notifications -->
+        <div id="toastBox"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
