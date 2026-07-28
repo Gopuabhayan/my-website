@@ -2,7 +2,7 @@
 
 Welcome to the official repository for my personal website! This site serves as my online portfolio, showcasing my projects, skills, background, and blog posts.
 
-🔗 **Live Demo:** [my-website-mu-weld-29.vercel.app) *(Update with your live URL if hosted elsewhere, e.g., Vercel/Netlify)*
+🔗 **Live Demo:** [https://my-website-mu-weld-29.vercel.app](https://my-website-mu-weld-29.vercel.app) *(Update with your live URL if hosted elsewhere, e.g., Vercel/Netlify)*
 
 ---
 
